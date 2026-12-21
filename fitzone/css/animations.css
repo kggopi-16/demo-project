@@ -1,0 +1,18 @@
+/* FITZONE keyframes + reveal */
+@keyframes lineUp{to{transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,40px)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes modalIn{from{opacity:0;transform:translateY(26px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes bounce{0%{transform:scale(1)}30%{transform:scale(1.55)}60%{transform:scale(.85)}100%{transform:scale(1)}}
+@keyframes heartPop{0%{transform:scale(.4)}50%{transform:scale(1.5)}100%{transform:scale(1)}}
+@keyframes toastIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes toastOut{to{opacity:0;transform:translateY(10px)}}
+.badge.bounce{animation:bounce .5s var(--ease)}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .ln>span{transform:none}.reveal,.sub,.hero .row{opacity:1;transform:none}
+}

@@ -1,0 +1,2 @@
+function count(){$('#saved').textContent=store.get('wish').length}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-wish]');if(!b)return;const id=b.dataset.wish;let w=store.get('wish');const has=w.includes(id);w=has?w.filter(x=>x!=id):[...w,id];store.set('wish',w);$$(`[data-wish="${id}"]`).forEach(x=>{x.classList.toggle('on',!has);x.setAttribute('aria-pressed',!has)});count();toast(has?'Removed from saved':'Saved');if(location.search.includes('saved'))document.dispatchEvent(new Event('wishchange'))});

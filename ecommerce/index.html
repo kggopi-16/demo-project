@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernhill — Everyday gear, well made</title>
+<meta name="description" content="Fernhill is a small shop for audio, watches, bags and footwear.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to products</a>
+
+<header class="site-header" id="home">
+  <div class="wrap bar">
+    <button class="icon-btn menu-btn" data-action="menu" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="#home" aria-label="Fernhill home"><span class="logo-mark">F</span>Fernhill</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <form class="search" id="searchForm" role="search" autocomplete="off">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="searchInput" type="search" placeholder="Search products" aria-label="Search products">
+    </form>
+    <button class="icon-btn" data-action="wishlist-filter" aria-label="Show wishlist" id="wishBtn">
+      <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+      <span class="badge" id="wishCount" hidden>0</span>
+    </button>
+    <button class="icon-btn" data-action="open-cart" aria-label="Open cart" id="cartBtn">
+      <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.5a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 8H6"/><circle cx="9" cy="19" r="1.2"/><circle cx="17" cy="19" r="1.2"/></svg>
+      <span class="badge" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="pill">Winter sale: up to 40% off</p>
+        <h1>Gear you'll still<br>reach for in five years.</h1>
+        <p class="lead">Headphones, watches, bags and shoes, chosen for how they feel after the first month, not the first minute.</p>
+        <div class="row">
+          <a class="btn btn-primary" href="#shop">Shop the collection</a>
+          <a class="btn btn-ghost" href="#trending">See what's trending</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img class="h1img" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700&q=80" alt="" data-fb>
+        <img class="h2img" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80" alt="" data-fb>
+        <img class="h3img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80" alt="" data-fb>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="categories">
+    <div class="wrap">
+      <div class="sec-head"><h2>Shop by category</h2></div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="featured">
+    <div class="wrap">
+      <div class="sec-head"><h2>Featured</h2><p>Our editors' picks this month.</p></div>
+      <div class="grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <section class="promo reveal">
+    <div class="wrap promo-in">
+      <div>
+        <h2>Free delivery on orders over ₹3,000</h2>
+        <p>Use code <strong>FERN10</strong> at checkout for an extra 10% off your first order. (Demo only.)</p>
+      </div>
+      <a class="btn btn-light" href="#shop">Start shopping</a>
+    </div>
+  </section>
+
+  <section class="section reveal" id="shop">
+    <div class="wrap">
+      <div class="sec-head"><h2>All products</h2><p id="resultInfo"></p></div>
+      <div class="toolbar">
+        <div class="chips" id="chips" role="tablist" aria-label="Filter by category"></div>
+        <label class="sort">Sort by
+          <select id="sortSel">
+            <option value="default">Featured</option>
+            <option value="asc">Price: low to high</option>
+            <option value="desc">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+      <div class="grid" id="shopGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="trending">
+    <div class="wrap">
+      <div class="sec-head"><h2>Trending now</h2><p>Most added to carts this week.</p></div>
+      <div class="grid" id="trendingGrid"></div>
+    </div>
+  </section>
+
+  <section class="section about reveal" id="about">
+    <div class="wrap about-grid">
+      <h2>A small shop with a short list.</h2>
+      <p>We test everything we sell for at least a month before it goes on the shelf. If it doesn't earn its place, it doesn't get listed. That's why there are only a few dozen things here, and why we're happy to take them back if you're not sure.</p>
+    </div>
+  </section>
+
+  <section class="news reveal">
+    <div class="wrap news-in">
+      <div><h2>Get new arrivals first</h2><p>One email a month. No spam, unsubscribe anytime.</p></div>
+      <form id="newsForm" class="news-form" novalidate>
+        <input id="newsEmail" type="email" placeholder="you@example.com" aria-label="Email address" required>
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+        <p class="err" id="newsErr" role="alert"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="wrap foot-grid">
+    <div><a class="logo" href="#home"><span class="logo-mark">F</span>Fernhill</a><p class="muted">Everyday gear, well made.</p></div>
+    <div><h3>Shop</h3><a href="#shop">All products</a><a href="#featured">Featured</a><a href="#trending">Trending</a></div>
+    <div><h3>Help</h3><a href="#contact">Shipping</a><a href="#contact">Returns</a><a href="#contact">Track order</a></div>
+    <div><h3>Contact</h3><a href="mailto:hello@fernhill.example">hello@fernhill.example</a><a href="tel:+910000000000">+91 00000 00000</a><span class="muted">Mon–Sat, 10am–6pm</span></div>
+  </div>
+  <div class="wrap copy">© 2026 Fernhill. Demo store, no real orders are placed.</div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay" data-action="close-cart"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Shopping cart">
+  <div class="drawer-head"><h2>Your cart</h2><button class="icon-btn" data-action="close-cart" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<!-- Product preview modal -->
+<div class="modal" id="previewModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Product details">
+  <div class="modal-bg" data-action="close-modal"></div>
+  <div class="modal-box wide" id="previewBox"></div>
+</div>
+
+<!-- Checkout modal -->
+<div class="modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Checkout">
+  <div class="modal-bg" data-action="close-modal"></div>
+  <div class="modal-box" id="checkoutBox"></div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="js/products.js"></script>
+<script src="js/wishlist.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

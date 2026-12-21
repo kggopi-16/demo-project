@@ -1,0 +1,54 @@
+/* ARCHNOVA responsive */
+@media (max-width:1100px){
+  .intro-grid,.svc-split,.two-col,.ba-grid,.faq-wrap,.enq-wrap,.pd-two,.contact-grid,.cta-in,.calc-cta-in{grid-template-columns:1fr;gap:40px}
+  .proj-grid,.rel-grid{grid-template-columns:repeat(2,1fr)}
+  .values,.team{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .pd-gal{grid-template-columns:repeat(2,1fr)}
+  .pd-meta{grid-template-columns:repeat(3,1fr)}
+  .masonry{columns:2}
+  .calc-grid{grid-template-columns:1fr}
+  .long-step{grid-template-columns:70px 1fr}.long-step dl{grid-column:2}
+  .mat{grid-template-columns:1fr}.mat-tabs{grid-template-columns:repeat(3,1fr);border:0;gap:6px}.mat-tabs button{border:1px solid var(--line);font-size:1.1rem}
+}
+@media (max-width:900px){
+  :root{--hdr:68px}
+  .only-desktop{display:none}.only-mobile{display:block}
+  .burger{display:block}
+  .nav{position:fixed;top:var(--hdr);left:0;right:0;bottom:0;background:var(--ivory);color:var(--ink);margin:0;padding:24px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .35s var(--ease),transform .35s var(--ease),visibility .35s;overflow-y:auto}
+  body.nav-open .nav{opacity:1;visibility:visible;transform:none}
+  .nav ul{flex-direction:column;gap:0}
+  .nav li{border-bottom:1px solid var(--line);opacity:0;transform:translateY(14px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
+  body.nav-open .nav li{opacity:1;transform:none}
+  body.nav-open .nav li:nth-child(1){transition-delay:.05s}body.nav-open .nav li:nth-child(2){transition-delay:.1s}body.nav-open .nav li:nth-child(3){transition-delay:.15s}body.nav-open .nav li:nth-child(4){transition-delay:.2s}body.nav-open .nav li:nth-child(5){transition-delay:.25s}body.nav-open .nav li:nth-child(6){transition-delay:.3s}body.nav-open .nav li:nth-child(7){transition-delay:.35s}
+  .nav a:not(.btn){display:block;padding:18px 4px;font-family:var(--serif);font-size:1.9rem;font-weight:600;letter-spacing:0;opacity:1}
+  .nav a:not(.btn)::after{display:none}
+  .nav li.only-mobile{border:0;margin-top:24px}.nav .btn{width:100%}
+  .section{padding:76px 0}
+  .feat-grid{grid-template-columns:1fr}.feat-grid .pcard.big{grid-row:auto}.feat-grid .pcard.big .pc-media{aspect-ratio:4/3}
+  .svc-row{grid-template-columns:1fr;gap:28px}.svc-row.flip .svc-img{order:0}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .ba-pair,.plan-body,.mat-panel{grid-template-columns:1fr}
+  .hero-in{padding-bottom:96px}.hero-cap{display:none}
+  .lightbox{padding:60px 12px}
+  .calc-form,.calc-out,.enq{padding:28px 22px}
+}
+@media (max-width:600px){
+  .wrap{width:min(1240px,100% - 36px)}
+  .proj-grid,.rel-grid,.values,.team,.steps,.grid2{grid-template-columns:1fr}
+  .masonry{columns:1}
+  .pd-gal{grid-template-columns:1fr 1fr;gap:10px}
+  .pd-meta{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:4px}
+  .pn{grid-template-columns:1fr}.pn a+a{text-align:left}
+  .mat-tabs{grid-template-columns:1fr 1fr}
+  .long-step{grid-template-columns:1fr}.long-step dl{grid-column:1}
+  .svc-list a{grid-template-columns:36px 1fr 20px;gap:12px}
+  .recent li{grid-template-columns:1fr}
+  .logo{font-size:1.25rem;letter-spacing:.16em}
+  .hero-title{font-size:clamp(2.4rem,12vw,3.6rem)}
+  .row .btn{flex:1 1 100%}
+  .wa-float{width:48px;height:48px;right:14px;bottom:14px}
+}

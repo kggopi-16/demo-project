@@ -1,0 +1,89 @@
+/* FITZONE shop: product cards, filters, product details modal */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s;animation:pop .45s var(--ease) both}
+.card:hover{transform:translateY(-7px);border-color:var(--lime);box-shadow:0 20px 40px -20px rgba(200,255,0,.25)}
+.card-media{position:relative;aspect-ratio:1/1;background:var(--s2);overflow:hidden;cursor:pointer}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.card:hover .card-media img{transform:scale(1.07)}
+.card.oos .card-media img{filter:grayscale(1) brightness(.6)}
+.off{position:absolute;left:12px;top:12px;background:var(--lime);color:#000;font-family:var(--head);font-weight:800;font-size:1rem;padding:3px 10px;border-radius:4px;letter-spacing:.03em}
+.wish{position:absolute;right:10px;top:10px;width:38px;height:38px;border-radius:50%;background:rgba(11,12,14,.78);display:grid;place-items:center;transition:transform .2s var(--ease),background .2s}
+.wish:hover{transform:scale(1.14);background:#000}
+.wish svg{width:19px;height:19px}
+.wish.on{color:var(--lime)}
+.wish.on svg{fill:currentColor;animation:heartPop .5s var(--ease)}
+.quick{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(11,12,14,.92);padding:9px;border-radius:6px;font-weight:600;font-size:.9rem;text-align:center;transform:translateY(170%);transition:transform .3s var(--ease)}
+.card:hover .quick,.quick:focus-visible{transform:none}
+.card-body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card-cat{font-size:.82rem;color:var(--mute)}
+.card h3{font-family:var(--body);font-weight:600;font-size:1.02rem;line-height:1.3;text-transform:none;letter-spacing:0;cursor:pointer;transition:color .2s}
+.card h3:hover{color:var(--lime)}
+.stars{color:var(--lime);letter-spacing:1px;font-size:.95rem}
+.stars em{font-style:normal;color:var(--mute);font-size:.82rem;letter-spacing:0;margin-left:6px}
+.stock{font-size:.82rem;font-weight:600}
+.stock.in{color:#7be26b}.stock.low{color:var(--warn)}.stock.out{color:var(--red)}
+.price{display:flex;align-items:baseline;gap:8px;margin-top:auto;padding-top:4px}
+.price b{font-size:1.25rem}
+.price s{color:var(--mute);font-size:.9rem}
+.add{margin-top:10px;width:100%;padding:11px;border-radius:6px;background:var(--text);color:#000;font-family:var(--head);font-weight:800;font-size:1.05rem;text-transform:uppercase;letter-spacing:.06em;transition:background .2s,transform .15s}
+.add:hover{background:var(--lime)}
+.add:active{transform:scale(.95)}
+.add.done{background:var(--lime);animation:bounce .5s var(--ease)}
+.add[disabled]{background:var(--s2);color:var(--mute);cursor:not-allowed}
+.add[disabled]:hover{background:var(--s2)}
+.empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--mute)}
+.empty svg{width:76px;height:76px;stroke-width:1.1;color:var(--line);margin-bottom:12px}
+.empty h3{color:var(--text);font-size:1.8rem;margin-bottom:6px}
+.empty .btn{margin-top:18px}
+
+/* shop layout */
+.shop-layout{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start;padding-bottom:40px}
+.shop-layout .grid{grid-template-columns:repeat(3,1fr)}
+.filters{position:sticky;top:90px;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;gap:12px}
+.filters h2{font-size:1.15rem;color:var(--lime);margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 14px;border-radius:99px;border:1px solid var(--line);font-size:.9rem;font-weight:500;transition:all .2s}
+.chip:hover{border-color:var(--lime)}
+.chip.active{background:var(--lime);color:#000;border-color:var(--lime);font-weight:600}
+.filters select{width:100%;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.filters select:focus{border-color:var(--lime);outline:0}
+.check{display:flex;align-items:center;gap:10px;cursor:pointer;color:var(--mute)}
+.check input{width:18px;height:18px;accent-color:var(--lime)}
+
+/* product details modal */
+.pv{display:grid;grid-template-columns:1fr 1.05fr}
+.pv-img{background:var(--s2);min-height:380px;position:relative}
+.pv-img img{width:100%;height:100%;object-fit:cover}
+.pv-info{padding:34px 30px;display:flex;flex-direction:column;gap:12px}
+.pv-info h2{font-size:2.3rem;margin:0}
+.pv-info>p{color:var(--mute);margin:0}
+.pv-info .price b{font-size:1.9rem;color:var(--lime)}
+.specs{width:100%;border-collapse:collapse;font-size:.92rem}
+.specs th,.specs td{text-align:left;padding:7px 0;border-bottom:1px solid var(--line)}
+.specs th{color:var(--mute);font-weight:500;width:40%}
+.pv-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.pv-row .qty{margin:0}
+.pv-row .add{flex:1;margin:0;min-width:150px}
+.pv-row .wish{position:static;border:1px solid var(--line);width:44px;height:44px}
+.related{grid-column:1/-1;padding:0 30px 30px}
+.related h3{font-size:1.5rem;margin-bottom:14px;font-style:italic}
+.rel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.rel{background:var(--s2);border-radius:8px;overflow:hidden;text-align:left;transition:transform .25s var(--ease),outline-color .2s;outline:1px solid transparent}
+.rel:hover{transform:translateY(-4px);outline-color:var(--lime)}
+.rel img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.rel span{display:block;padding:8px 10px 0;font-size:.85rem;font-weight:600;line-height:1.25}
+.rel b{display:block;padding:2px 10px 10px;color:var(--lime);font-size:.9rem}
+
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.shop-layout .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){
+  .shop-layout{grid-template-columns:1fr}
+  .filters{position:static}
+  .pv{grid-template-columns:1fr}
+  .pv-img{min-height:260px;max-height:320px}
+  .rel-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .grid,.shop-layout .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .card-body{padding:12px}.card h3{font-size:.93rem}
+  .quick{display:none}
+}

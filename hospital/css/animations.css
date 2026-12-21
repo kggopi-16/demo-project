@@ -1,0 +1,160 @@
+/* ==========================================================================
+   MEDICARE HOSPITAL — Animations, transitions and scroll reveal
+   Pure CSS keyframes. Loaded after style.css.
+   ========================================================================== */
+
+/* ---------- Keyframes ---------- */
+@keyframes heroZoom {
+  0% { transform: scale(1.1); }
+  100% { transform: scale(1.04); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulseDot {
+  0% { box-shadow: 0 0 0 0 rgba(255, 107, 131, .55); }
+  70% { box-shadow: 0 0 0 9px rgba(255, 107, 131, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 107, 131, 0); }
+}
+
+@keyframes softPulse {
+  0%, 100% { box-shadow: 0 0 0 4px rgba(23, 185, 120, .16); }
+  50% { box-shadow: 0 0 0 7px rgba(23, 185, 120, .06); }
+}
+
+@keyframes drawLine {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(.9); }
+  70% { transform: scale(1.03); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(16px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes toastOut {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(10px) scale(.97); }
+}
+
+@keyframes pinBounce {
+  0%, 100% { transform: translate(-50%, -100%); }
+  50% { transform: translate(-50%, -112%); }
+}
+
+@keyframes pinShadow {
+  0%, 100% { transform: translateX(-50%) scale(1); opacity: .28; }
+  50% { transform: translateX(-50%) scale(.78); opacity: .16; }
+}
+
+@keyframes floatSoft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+/* ---------- Scroll reveal ----------
+   Uses the individual "translate" property so it never fights the hover
+   "transform" used by cards and buttons. */
+.reveal {
+  opacity: 0;
+  translate: 0 24px;
+  transition:
+    opacity .75s cubic-bezier(.2, .7, .2, 1),
+    translate .75s cubic-bezier(.2, .7, .2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* ---------- Ambient motion ---------- */
+.hero__bg { animation: heroZoom 18s ease-out both; }
+.status-dot { animation: softPulse 2.6s ease-in-out infinite; }
+.status-dot--light { animation: none; }
+
+/* ---------- Button polish ---------- */
+.btn--primary { overflow: hidden; }
+.btn--primary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .34), transparent);
+  transform: skewX(-20deg);
+  transition: left .65s ease;
+  pointer-events: none;
+}
+.btn--primary:hover::after { left: 150%; }
+.btn--primary:disabled::after, .btn--primary.is-loading::after { display: none; }
+.btn--outline, .btn--ghost, .btn--glass, .btn--white, .btn--ghost-light, .btn--danger-ghost {
+  transition: transform .22s ease, box-shadow .22s ease, background .22s ease, color .22s ease, border-color .22s ease;
+}
+
+/* ---------- Card + tile micro-interactions ---------- */
+.quick-card { transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; }
+.quick-card:hover { border-color: rgba(18, 104, 214, .26); }
+.dept-card__link .icon,
+.service-card__action .icon,
+.text-link .icon { transition: transform .25s ease; }
+.service-card:hover .service-card__action .icon { transform: translateX(4px); }
+.avatar { transition: transform .3s ease; }
+.testimonial-card:hover .avatar { transform: scale(1.06) rotate(-4deg); }
+
+/* ---------- Modal motion ---------- */
+.modal__backdrop { animation: fadeIn .25s ease both; }
+.modal.is-open .modal__close { animation: popIn .35s ease .05s both; }
+
+/* ---------- Booking success ---------- */
+.booking-confirm { animation: fadeUp .45s ease both; }
+.confirm-check svg { animation: popIn .45s cubic-bezier(.2, .8, .2, 1) both; }
+.confirm-id { animation: fadeUp .45s ease .25s both; }
+
+/* ---------- Loading shimmer for locked time slots ---------- */
+@keyframes slotShimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: 200px 0; }
+}
+.slot-groups.is-locked .slot-pill > span {
+  background-image: linear-gradient(100deg, #f1f5f9 20%, #f8fafc 40%, #f1f5f9 60%);
+  background-size: 400px 100%;
+  animation: slotShimmer 1.9s linear infinite;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1 !important; translate: 0 0 !important; }
+  .hero__bg { animation: none; transform: scale(1.04); }
+  .btn:hover, .doctor-card:hover, .dept-card:hover, .facility-card:hover, .package-card:hover, .service-card:hover, .testimonial-card:hover, .step-card:hover, .quick-card:hover, .contact-info-card:hover { transform: none; }
+  .btn--primary::after { display: none; }
+  .slot-groups.is-locked .slot-pill > span { animation: none; }
+  .confirm-check__circle, .confirm-check__tick { animation: none; stroke-dashoffset: 0; }
+  .modal__dialog { transform: none !important; }
+  .map-pin, .map-pin::after { animation: none; }
+}

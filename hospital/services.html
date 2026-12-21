@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Services &amp; Health Checkup Packages (Demo) | Medicare Hospital</title>
+  <meta name="description" content="Explore demo patient services and five fictional health checkup packages at Medicare Hospital. Sample content only: appointment booking, laboratory, pharmacy, ambulance, admission, insurance and billing.">
+  <meta name="theme-color" content="#0b2a52">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="page-services">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <p class="topbar__note"><span class="topbar__dot" aria-hidden="true"></span> Demo website — all hospital details, doctors, prices and reviews are fictional.</p>
+        <div class="topbar__contacts">
+          <a href="tel:+15550109111"><span>24/7 Emergency (demo):</span> +1 (555) 010-9111</a>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container navbar__inner">
+        <a class="brand" href="index.html" aria-label="Medicare Hospital — home (demo website)">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="46" height="46"><path d="M24 37c-7.6-5.2-13-10.1-13-16.5A7.4 7.4 0 0 1 24 15.8a7.4 7.4 0 0 1 13 4.7C37 26.9 31.6 31.8 24 37Z" fill="#fff"/><path d="M24 20v10M19 25h10" fill="none" stroke="#0e65d0" stroke-width="3.2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand__text"><span class="brand__name">MEDICARE</span><span class="brand__sub">HOSPITAL</span></span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryMenu" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="navbar__menu" id="primaryMenu">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="services.html" aria-current="page">Services</a></li>
+            <li><a href="index.html#facilities">Facilities</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="navbar__actions">
+            <button class="btn btn--primary btn--sm navbar__cta" type="button" data-book>Book Appointment <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="pageTitle">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span>
+        </nav>
+        <span class="eyebrow eyebrow--light">Patient services &middot; Demo information</span>
+        <h1 id="pageTitle">Support at every step, <span>from booking to billing.</span></h1>
+        <p>Seven fictional patient services and five sample health checkup packages show how a hospital can explain its support clearly. All information, tests and prices on this page are demo content.</p>
+        <ul class="page-hero__chips" aria-label="Services highlights">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg> 7 patient services</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg> 5 sample checkup packages</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg> No real prices or offers</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PATIENT SERVICES ================= -->
+    <section class="section" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <span class="eyebrow">Patient services</span>
+          <h2 id="servicesTitle">Practical support, <span class="text-teal">explained simply.</span></h2>
+          <p>From online booking to insurance paperwork, these sample service guides show what patients need to know before, during and after a hospital visit.</p>
+        </div>
+        <div class="demo-callout demo-callout--center reveal">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <p><strong>Sample information only.</strong> These services are described for a UI prototype and are not real hospital policies, prices or medical advice.</p>
+        </div>
+        <div class="grid grid--3" data-grid="services"></div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section section--tight section--facilities" aria-labelledby="processTitle">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <span class="eyebrow">How demo booking works</span>
+          <h2 id="processTitle">Three simple steps to your <span class="text-teal">demo appointment.</span></h2>
+          <p>No account, no payment and no backend. Your booking lives only in this browser.</p>
+        </div>
+        <div class="steps-grid steps-grid--light">
+          <article class="step-card reveal">
+            <span class="step-card__num">01</span>
+            <span class="step-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <h3>Choose care</h3>
+            <p>Select a department or doctor. The form shows only the demo doctors who work in that department.</p>
+          </article>
+          <article class="step-card reveal" style="--reveal-delay:90ms">
+            <span class="step-card__num">02</span>
+            <span class="step-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15h3M8 18h6"/></svg></span>
+            <h3>Pick a date and time</h3>
+            <p>Past dates and Sundays are blocked in the demo. Unlock the sample time slots by choosing an open day.</p>
+          </article>
+          <article class="step-card reveal" style="--reveal-delay:180ms">
+            <span class="step-card__num">03</span>
+            <span class="step-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h3>Confirm and save</h3>
+            <p>Check the live summary, confirm the demo booking and get a unique demo ID that you can view or cancel in the dashboard.</p>
+          </article>
+        </div>
+        <div class="section-cta reveal">
+          <button class="btn btn--primary btn--lg" type="button" data-book>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Book a demo appointment
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PACKAGES ================= -->
+    <section class="section section--soft" id="packages" aria-labelledby="packagesTitle">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <span class="eyebrow">Health checkup packages</span>
+          <h2 id="packagesTitle">Five sample packages, <span class="text-teal">one clear choice.</span></h2>
+          <p>Review the sample tests and fictional prices, then book a demo appointment for the package that fits your needs.</p>
+        </div>
+        <div class="demo-callout demo-callout--center reveal">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <p><strong>Not real hospital offerings.</strong> All package names, test lists and sample prices are fictional. They are not medical advice, a diagnosis or a real quote. Always discuss health checks with a qualified doctor.</p>
+        </div>
+        <div class="grid grid--3" data-grid="packages"></div>
+        <div class="insurance-note reveal">
+          <div class="insurance-note__icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
+          </div>
+          <div>
+            <h3>Insurance and billing (demo)</h3>
+            <p>In this fictional hospital, the billing desk shares a written estimate before planned care, explains itemised bills and helps with insurance paperwork. Cashless and reimbursement options are sample content only. For billing questions, use the demo contact form and choose “Insurance and billing”.</p>
+          </div>
+          <a class="btn btn--outline btn--sm" href="contact.html?subject=billing#contact-form">Ask about billing</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="svcCtaTitle">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <span class="eyebrow eyebrow--light">Ready when you are</span>
+            <h2 id="svcCtaTitle">Start with a demo appointment.</h2>
+            <p>Pick a department, choose a sample doctor and see the full booking flow in action. No real hospital is contacted.</p>
+          </div>
+          <div class="cta-band__actions">
+            <button class="btn btn--white" type="button" data-book>Book an appointment (demo)</button>
+            <a class="btn btn--ghost-light" href="appointments.html#dashboard">View patient dashboard</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__about">
+        <a class="brand brand--footer" href="index.html" aria-label="Medicare Hospital — home (demo website)">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="46" height="46"><path d="M24 37c-7.6-5.2-13-10.1-13-16.5A7.4 7.4 0 0 1 24 15.8a7.4 7.4 0 0 1 13 4.7C37 26.9 31.6 31.8 24 37Z" fill="#fff"/><path d="M24 20v10M19 25h10" fill="none" stroke="#0e65d0" stroke-width="3.2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand__text"><span class="brand__name">MEDICARE</span><span class="brand__sub">HOSPITAL</span></span>
+        </a>
+        <p>A fictional multi-speciality hospital built as a frontend demonstration. No real medical services, appointments, prices or patient records exist here.</p>
+        <p class="footer__demo"><span class="topbar__dot" aria-hidden="true"></span> Demo data only &middot; UI prototype</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="index.html#facilities">Facilities</a></li>
+          <li><a href="appointments.html#dashboard">My Appointments</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Departments</h3>
+        <ul class="footer-links">
+          <li><a href="doctors.html?department=cardiology">Cardiology</a></li>
+          <li><a href="doctors.html?department=neurology">Neurology</a></li>
+          <li><a href="doctors.html?department=orthopaedics">Orthopaedics</a></li>
+          <li><a href="doctors.html?department=paediatrics">Paediatrics</a></li>
+          <li><a href="doctors.html?department=oncology">Oncology</a></li>
+          <li><a href="departments.html">All 12 departments</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact (Demo)</h3>
+        <ul class="footer-contact">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>123 Wellness Avenue, Health City, HC 00000 <em>(demo address)</em></span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg><span><a href="tel:+15550102400">+1 (555) 010-2400</a> <em>(placeholder)</em><br><a href="tel:+15550109111">+1 (555) 010-9111</a> <em>(emergency demo)</em></span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><a href="mailto:care@medicare-demo.example">care@medicare-demo.example</a> <em>(placeholder)</em></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span data-year>2026</span> Medicare Hospital. Frontend demonstration only.</p>
+      <p>Placeholder contact details. No real patient data is collected.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/appointments.js"></script>
+  <script src="js/doctors.js"></script>
+</body>
+</html>

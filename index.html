@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A central showcase of website projects and digital resources.">
+  <title>Project Showcase</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1020; --panel:#141b31; --text:#f4f7ff; --muted:#aab4d0; --line:#283352; --accent:#8ea7ff; --accent-2:#b8f2d5; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--text); background:radial-gradient(circle at 10% 0%, #263867 0, transparent 34%), var(--bg); }
+    .wrap { width:min(1120px, calc(100% - 40px)); margin:auto; padding:72px 0 48px; }
+    header { max-width:720px; margin-bottom:42px; }
+    .eyebrow { margin:0 0 14px; color:var(--accent-2); font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(2.5rem, 7vw, 5.5rem); line-height:.96; letter-spacing:-.06em; }
+    .intro { margin:22px 0 0; color:var(--muted); font-size:1.08rem; line-height:1.7; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(245px, 1fr)); gap:18px; }
+    .card { display:flex; min-height:215px; flex-direction:column; padding:24px; border:1px solid var(--line); border-radius:22px; background:linear-gradient(145deg, rgba(25,34,61,.95), rgba(15,21,40,.95)); box-shadow:0 18px 50px rgba(0,0,0,.16); transition:transform .2s ease, border-color .2s ease; }
+    .card:hover { transform:translateY(-4px); border-color:var(--accent); }
+    .number { color:var(--accent); font-size:.78rem; font-weight:800; letter-spacing:.12em; }
+    h2 { margin:18px 0 9px; font-size:1.35rem; letter-spacing:-.02em; }
+    .card p { margin:0; color:var(--muted); line-height:1.55; }
+    .launch { display:inline-flex; align-items:center; gap:8px; width:max-content; margin-top:auto; padding-top:22px; color:var(--text); font-weight:800; text-decoration:none; }
+    .launch:hover { color:var(--accent-2); }
+    .launch span { transition:transform .2s ease; }
+    .launch:hover span { transform:translateX(4px); }
+    .resource { border-style:dashed; }
+    footer { margin-top:48px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+    @media (max-width:600px) { .wrap { width:min(100% - 28px, 1120px); padding-top:44px; } .card { min-height:190px; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">Selected work · 2026</p>
+      <h1>Website project showcase.</h1>
+      <p class="intro">Explore the live static website projects and supporting resources in this collection. Every link works with GitHub Pages using relative paths.</p>
+    </header>
+
+    <section class="grid" aria-label="Projects">
+      <article class="card"><span class="number">01</span><h2>Archnova</h2><p>Architecture, construction and interior design studio website.</p><a class="launch" href="./archnova/index.html">Open project <span aria-hidden="true">→</span></a></article>
+      <article class="card"><span class="number">02</span><h2>Fernhill Ecommerce</h2><p>Modern ecommerce storefront with product and cart interactions.</p><a class="launch" href="./ecommerce/index.html">Open project <span aria-hidden="true">→</span></a></article>
+      <article class="card"><span class="number">03</span><h2>Estately</h2><p>Real estate discovery experience with property browsing pages.</p><a class="launch" href="./estately/index.html">Open project <span aria-hidden="true">→</span></a></article>
+      <article class="card"><span class="number">04</span><h2>Fitzone</h2><p>Fitness brand website with shop and checkout flow.</p><a class="launch" href="./fitzone/index.html">Open project <span aria-hidden="true">→</span></a></article>
+      <article class="card"><span class="number">05</span><h2>Medicare Hospital</h2><p>Healthcare website with departments, doctors and appointments.</p><a class="launch" href="./hospital/index.html">Open project <span aria-hidden="true">→</span></a></article>
+      <article class="card"><span class="number">06</span><h2>Nivi Jewels</h2><p>Jewellery storefront publish build with a refined product-led layout.</p><a class="launch" href="./nivi-jewels/dist/index.html">Open project <span aria-hidden="true">→</span></a></article>
+      <article class="card"><span class="number">07</span><h2>Savora Restaurant</h2><p>Restaurant website with menu, gallery and reservation pages.</p><a class="launch" href="./restaurant/index.html">Open project <span aria-hidden="true">→</span></a></article>
+      <article class="card"><span class="number">08</span><h2>Saams Dental</h2><p>Dental clinic website with service and contact information.</p><a class="launch" href="./saams%20dental/SAMMS_Dental_Website/index.html">Open project <span aria-hidden="true">→</span></a></article>
+    </section>
+
+    <footer>Static showcase · Ready for GitHub Pages</footer>
+  </main>
+</body>
+</html>

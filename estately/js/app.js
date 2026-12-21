@@ -1,0 +1,28 @@
+const io='IntersectionObserver'in window?new IntersectionObserver(a=>a.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.05}):null;
+function observe(){$$('.reveal').forEach(x=>io?io.observe(x):x.classList.add('in'))}
+const page=location.pathname.split('/').pop().replace('.html','')||'index',param=k=>new URLSearchParams(location.search).get(k);
+const fill=(id,h)=>{const e=$('#'+id);if(e)e.innerHTML=h};
+function detail(){const d=$('#detail');if(!d)return;const p=PROPERTIES.find(x=>x.id==param('id'))||PROPERTIES[0],a=AGENTS[p.agent];
+const plan=p.area?['Living and dining','Kitchen','Bedroom or cabin','Terrace']:['Entry','Open plot','Utility strip','Boundary'];
+d.innerHTML=`<h1>${p.name}</h1><p>${p.id}. ${p.type} for ${p.status.toLowerCase()} in ${p.location}. ${p.listing}</p><div class="gallery">${p.images.map((s,i)=>`<button data-zoom="${i}" class="pic"><img src="${s}" alt="${p.name}, view ${i+1}"></button>`).join('')}</div><h2>${price(p)}</h2><p>${p.description}</p><button class="btn ghost" data-wish="${p.id}">♥ Save</button> <label class="check"><input type="checkbox" data-compare="${p.id}" ${store.get('compare').includes(p.id)?'checked':''}> Compare</label>
+<h2>Specifications</h2><table><tr><th>Bedrooms</th><td>${p.beds}</td></tr><tr><th>Bathrooms</th><td>${p.baths}</td></tr><tr><th>Built-up area</th><td>${p.area} sq ft</td></tr><tr><th>Plot area</th><td>${p.plot} sq ft</td></tr></table><h2>Amenities</h2><p class="chips">${p.amenities.map(x=>`<span>${x}</span>`).join('')}</p>
+<h2>Location</h2><p>${p.location}, a fictional neighbourhood.</p><div id="map"></div><h2>Floor plan (indicative)</h2><div class="plan">${plan.map(x=>`<span>${x}</span>`).join('')}</div>
+<h2>Your agent</h2><p><a href="agents.html?id=${a.id}">${a.name}</a>, ${a.focus}. ${a.email}</p><p><a class="btn" href="contact.html?id=${p.id}">Schedule a site visit</a> <a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent('Demo enquiry about '+p.name+' ('+p.id+')')}">Share enquiry on WhatsApp</a></p>
+<h2>Send an enquiry</h2><form id="enquiry" class="panel fields"><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label><label class="full">Message<textarea name="message" required></textarea></label><input type="hidden" name="property" value="${p.id}"><button class="btn full">Send demo enquiry</button><p class="full msg" role="status"></p></form><h2>Similar properties</h2><div class="grid">${PROPERTIES.filter(x=>x!=p&&(x.type==p.type||x.location==p.location)).slice(0,3).map(card).join('')}</div>`;
+let n=0;const show=()=>modal(`<img src="${p.images[n]}" alt="${p.name}, view ${n+1}"><button class="btn" id="more">Next image</button>`);
+d.addEventListener('click',e=>{const z=e.target.closest('[data-zoom]');if(z){n=+z.dataset.zoom;show()}});
+$('#modal').addEventListener('click',e=>{if(e.target.id=='more'){n=(n+1)%3;$('#modal img').src=p.images[n]}})}
+function init(){
+detail();
+fill('featured',[0,3,6].map(i=>card(PROPERTIES[i])).join(''));
+fill('cats',TYPES.map(t=>`<a href="properties.html?type=${encodeURIComponent(t)}">${t}</a>`).join(''));
+fill('locs',Object.keys(PLACES).map(l=>`<a href="properties.html?location=${encodeURIComponent(l)}">${l}</a>`).join(''));
+fill('map',`<svg viewBox="0 0 100 80" role="img" aria-label="Sample map, not to scale"><path d="M0 55Q40 45 60 70T100 62" stroke="#7f9fb8" stroke-width="5" fill="none"/><path d="M10 0L45 80M0 30L100 45" stroke="#d8cdb6" stroke-width="1.5"/>${Object.entries(PLACES).map(([n,[x,y]])=>`<a href="properties.html?location=${encodeURIComponent(n)}"><circle cx="${x}" cy="${y}" r="2.2" fill="#c5a467"/><text x="${x}" y="${y-4}" font-size="3.5" text-anchor="middle">${n}</text></a>`).join('')}</svg><small>Sample map of fictional places</small>`);
+fill('projects',[['Ivory Quarter','Marina Heights','Apartments, demo handover 2028'],['Cedar Crest','Cedar Hills','Villas, demo handover 2027'],['Grove Meadows','Palm Grove','Plotted community, demo phase one']].map(([n,l,d],i)=>`<article class="card reveal"><span class="pic"><img src="${photo(['1593714604578-d9e41b00c6c6','1613490493576-7fde63acd811','1544984243-ec57ea16fe25'][i])}" alt="Sample photo for ${n}"></span><div><h3>${n}</h3><p>${l}. ${d}</p><a href="properties.html?location=${encodeURIComponent(l)}">See homes nearby</a></div></article>`).join(''));
+fill('agents',AGENTS.map(a=>`<article class="card"><div><h3>${a.name}</h3><p>${a.focus}</p><a href="agents.html?id=${a.id}">View profile</a></div></article>`).join(''));
+const a=AGENTS[param('id')];if(a)fill('agent',`<div class="panel"><h2>${a.name}</h2><p>Demo agent for ${a.focus.toLowerCase()}. ${a.email}</p></div><h2>${a.name.split(' ')[0]}’s listings</h2><div class="grid">${PROPERTIES.filter(p=>p.agent==a.id).map(card).join('')}</div>`);
+fill('stats',[[PROPERTIES.length,'demo properties'],[TYPES.length,'categories'],[Object.keys(PLACES).length,'locations'],[AGENTS.length,'demo agents']].map(([n,l])=>`<p><strong>${n}</strong>${l}</p>`).join(''));
+const s=$('#slider');if(s){const q=['Comparing three homes side by side settled our choice. (Priya, demo client)','Booking a visit took a minute. (Daniel, demo client)','The filters found us a workspace quickly. (Farah, demo client)'];let i=0;const go=d=>{i=(i+d+3)%3;s.textContent=q[i]};go(0);$('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>go(1),6000)}
+$('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#links').classList.toggle('open'));
+initFilters(page);initEMI();initForms();count();bar();observe()}
+init();
