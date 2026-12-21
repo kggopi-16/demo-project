@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Table — SAVORA</title>
+  <meta name="description" content="Request a table at SAVORA, Chennai. This is a demo reservation form: requests are saved in your browser only and no real booking is made.">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="reservation">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero page-hero--compact" aria-labelledby="page-title">
+      <img class="page-hero__bg" src="assets/images/interiors/about-table.jpg" alt="A candlelit table set for two with a reserved card" width="1400" height="1000">
+      <div class="container page-hero__content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Book a Table</span></nav>
+        <span class="kicker">Reservations</span>
+        <h1 id="page-title">Your table is <em>waiting.</em></h1>
+        <p>Tell us when you would like to visit and how you like to sit. This is a demo reservation form — your request is saved in this browser only and no real table is booked.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Table reservation">
+      <div class="container">
+        <div class="reserve-layout">
+          <div class="reserve-main">
+            <form class="form-panel" id="reservation-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="res-name">Full Name</label>
+                  <input type="text" id="res-name" name="name" placeholder="e.g. Aarthi Raghavan" autocomplete="name" required aria-describedby="res-name-error">
+                  <p class="field__error" id="res-name-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="res-email">Email Address</label>
+                  <input type="email" id="res-email" name="email" placeholder="name@example.com" autocomplete="email" inputmode="email" required aria-describedby="res-email-error">
+                  <p class="field__error" id="res-email-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="res-phone">Mobile Number</label>
+                  <input type="tel" id="res-phone" name="phone" placeholder="98765 43210 or +91 98765 43210" autocomplete="tel" inputmode="tel" required aria-describedby="res-phone-error">
+                  <p class="field__error" id="res-phone-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="res-date">Date</label>
+                  <input type="date" id="res-date" name="date" required aria-describedby="res-date-error res-date-hint">
+                  <p class="field__error" id="res-date-error" aria-live="polite"></p>
+                  <p class="field__hint" id="res-date-hint">Open Tuesday to Sunday. Requests can be made up to 90 days ahead.</p>
+                </div>
+                <div class="field">
+                  <label for="res-time">Time</label>
+                  <select id="res-time" name="time" required aria-describedby="res-time-error">
+                    <option value="">Select a time slot</option>
+                    <optgroup label="Lunch">
+                      <option value="12:00 PM">12:00 PM</option>
+                      <option value="12:30 PM">12:30 PM</option>
+                      <option value="1:00 PM">1:00 PM</option>
+                      <option value="1:30 PM">1:30 PM</option>
+                      <option value="2:00 PM">2:00 PM</option>
+                      <option value="2:30 PM">2:30 PM</option>
+                      <option value="3:00 PM">3:00 PM</option>
+                    </optgroup>
+                    <optgroup label="Dinner">
+                      <option value="6:30 PM">6:30 PM</option>
+                      <option value="7:00 PM">7:00 PM</option>
+                      <option value="7:30 PM">7:30 PM</option>
+                      <option value="8:00 PM">8:00 PM</option>
+                      <option value="8:30 PM">8:30 PM</option>
+                      <option value="9:00 PM">9:00 PM</option>
+                      <option value="9:30 PM">9:30 PM</option>
+                      <option value="10:00 PM">10:00 PM</option>
+                    </optgroup>
+                  </select>
+                  <p class="field__error" id="res-time-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="res-guests">Number of Guests</label>
+                  <select id="res-guests" name="guests" required aria-describedby="res-guests-error res-guests-hint">
+                    <option value="">Select party size</option>
+                    <option value="1">1 guest</option>
+                    <option value="2">2 guests</option>
+                    <option value="3">3 guests</option>
+                    <option value="4">4 guests</option>
+                    <option value="5">5 guests</option>
+                    <option value="6">6 guests</option>
+                    <option value="7">7 guests</option>
+                    <option value="8">8 guests</option>
+                    <option value="9">9 guests</option>
+                    <option value="10">10 guests</option>
+                    <option value="11">11 guests</option>
+                    <option value="12">12 guests</option>
+                  </select>
+                  <p class="field__error" id="res-guests-error" aria-live="polite"></p>
+                  <p class="field__hint" id="res-guests-hint">More than 12 guests? See <a href="events.html" style="color:var(--gold-light);text-decoration:underline">Private Dining</a>.</p>
+                </div>
+                <div class="field field--full">
+                  <label for="res-seating">Seating Preference</label>
+                  <select id="res-seating" name="seating" required aria-describedby="res-seating-error">
+                    <option value="">Choose where you would like to sit</option>
+                    <option value="indoor">Indoor dining room</option>
+                    <option value="garden">Courtyard garden (weather permitting)</option>
+                    <option value="window">Window booth (2–4 guests)</option>
+                    <option value="chef-counter">Chef's counter (subject to availability)</option>
+                    <option value="no-preference">No preference — surprise us</option>
+                  </select>
+                  <p class="field__error" id="res-seating-error" aria-live="polite"></p>
+                </div>
+                <div class="field field--full">
+                  <label for="res-requests">Special Requests <em id="requests-count">0 / 400</em></label>
+                  <textarea id="res-requests" name="requests" maxlength="400" placeholder="Allergies, a celebration, a high chair, a quieter table — tell us anything that would make your visit better." aria-describedby="res-requests-error"></textarea>
+                  <p class="field__error" id="res-requests-error" aria-live="polite"></p>
+                </div>
+                <div class="field field--full form-actions">
+                  <button type="submit" class="btn btn--primary btn--block">Request Demo Reservation <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+                  <p class="form-disclaimer"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg><span><strong>Demo only.</strong> Submitting this form does not book a table. Your request is saved in this browser's local storage and nothing is sent to the restaurant.</span></p>
+                </div>
+              </div>
+            </form>
+
+            <div class="confirmation" id="reservation-success" hidden tabindex="-1" aria-live="polite"></div>
+
+            <section class="saved-requests" id="saved-requests" hidden aria-labelledby="saved-title">
+              <div class="saved-requests__head">
+                <h3 id="saved-title">Your saved demo requests</h3>
+                <button type="button" class="text-link-btn" data-clear-reservations>Clear saved requests <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+              </div>
+              <ul class="saved-list" id="saved-list"></ul>
+            </section>
+          </div>
+
+          <aside class="reserve-aside" aria-label="Reservation information">
+            <div class="aside-card aside-card--demo">
+              <h3><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg> This is a demo</h3>
+              <p>SAVORA is a fictional restaurant built for a web design portfolio. This form validates your details, shows a confirmation screen and saves a demo request in this browser. <strong style="color:var(--gold-light);font-weight:600">No real reservation is made.</strong></p>
+            </div>
+            <div class="aside-card">
+              <h3>Good to Know</h3>
+              <ul class="aside-list">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg><span>We are open Tuesday to Sunday and closed on Mondays.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Lunch: 12:00 – 3:30 PM (until 4:00 PM on weekends). Dinner: 6:30 – 11:00 PM.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg><span>Tables are held for 15 minutes. For 12+ guests, explore our private dining options.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg><span>Tell us about allergies or celebrations. Our kitchen will do its best to help.</span></li>
+              </ul>
+            </div>
+            <div class="aside-card">
+              <h3>Opening Hours</h3>
+              <ul class="aside-hours">
+                <li><span>Tue – Thu lunch</span><strong>12:00 – 3:30 PM</strong></li>
+                <li><span>Tue – Thu dinner</span><strong>6:30 – 11:00 PM</strong></li>
+                <li><span>Fri – Sun lunch</span><strong>12:00 – 4:00 PM</strong></li>
+                <li><span>Fri – Sun dinner</span><strong>6:30 – 11:30 PM</strong></li>
+                <li><span>Monday</span><strong>Closed</strong></li>
+              </ul>
+            </div>
+            <div class="aside-card">
+              <h3>Prefer to Chat?</h3>
+              <p style="margin-bottom:16px">Message our demo WhatsApp number and we will get back to you — in a real world, at least.</p>
+              <a class="btn btn--outline btn--block" href="#" data-whatsapp data-wa-message="Hello SAVORA, I have a question about a table reservation. (Demo enquiry)"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg> WhatsApp Us</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/reservation.js" defer></script>
+</body>
+</html>

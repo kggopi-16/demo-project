@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAVORA — Modern Dining Experience in Chennai</title>
+  <meta name="description" content="SAVORA is a fictional modern dining room on Cathedral Road, Chennai. Explore our menu, order online, reserve a table and discover private dining. Demo website.">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__bg" src="assets/images/hero/hero.jpg" alt="A table spread with Indian dishes, curries, breads and chutneys at SAVORA" width="2000" height="1250" fetchpriority="high">
+      <div class="container hero__content">
+        <div class="hero__eyebrow reveal">
+          <span class="kicker">Chennai · Est. 2016</span>
+          <span class="hero__eyebrow-sep" aria-hidden="true"></span>
+          <span>Modern Indian &amp; Continental</span>
+        </div>
+        <h1 class="hero__title reveal" id="hero-title" style="--delay:.08s">Where Every Bite Becomes a <em>Memory.</em></h1>
+        <p class="hero__text reveal" style="--delay:.16s">A contemporary dining room on Cathedral Road, where the soul of Tamil kitchens meets the quiet confidence of fine dining. Seasonal produce, open fire and hospitality that feels personal.</p>
+        <div class="hero__actions reveal" style="--delay:.24s">
+          <a href="reservation.html" class="btn btn--primary">Book a Table <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          <a href="menu.html" class="btn btn--outline">Explore the Menu <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+      <a href="#welcome" class="hero__scroll" aria-label="Scroll to discover SAVORA">Scroll to discover</a>
+      <div class="hero__meta">
+        <div class="container hero__meta-inner">
+          <div class="hero__meta-item"><span>Find Us</span><strong>18, Cathedral Road, Gopalapuram</strong></div>
+          <div class="hero__meta-item"><span>Lunch &amp; Dinner</span><strong>Tuesday – Sunday · Closed Mondays</strong></div>
+          <div class="hero__meta-item"><span>Reservations</span><strong>+91 44 4000 1234</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="container ticker__inner">
+        <span>Seasonal Plates</span><i>✦</i>
+        <span>Charcoal &amp; Wood Fire</span><i>✦</i>
+        <span>Tamil Pantry</span><i>✦</i>
+        <span>Handmade Daily</span><i>✦</i>
+        <span>Warm Hospitality</span>
+      </div>
+    </div>
+
+    <!-- Welcome / about preview -->
+    <section class="section" id="welcome">
+      <div class="container editorial">
+        <div class="editorial__media editorial__media--frame reveal">
+          <img src="assets/images/interiors/about-interior.jpg" alt="Warm golden pendant lights above the SAVORA dining room" width="1200" height="1500" loading="lazy">
+          <div class="editorial__tag"><strong>Est. 2016</strong><span>Cathedral Road, Chennai</span></div>
+        </div>
+        <div class="editorial__content reveal" style="--delay:.1s">
+          <span class="kicker">Welcome to SAVORA</span>
+          <h2 class="section-title">A dining room built around <em>memory</em> and craft.</h2>
+          <p>SAVORA began as a twelve-seat supper club and grew into one of Chennai's most loved dining rooms. The idea has not changed: cook the food we grew up with, treat every ingredient with respect, and make guests feel at home.</p>
+          <p>Today, Head Chef Arjun Nair leads a kitchen that moves easily between Chettinad pepper, slow-dum biryani, wood-fired pizza and herb-crusted lamb. The menu is short, seasonal and cooked from scratch every day.</p>
+          <div class="stats">
+            <div class="stat"><strong>10+</strong><span>Years of hosting</span></div>
+            <div class="stat"><strong>60</strong><span>Seats, indoors &amp; garden</span></div>
+            <div class="stat"><strong>36</strong><span>Dishes, eight chapters</span></div>
+          </div>
+          <div class="editorial__signature">
+            <div>
+              <span class="signature-name">Arjun Nair</span>
+              <span class="signature-role">Head Chef &amp; Culinary Director</span>
+            </div>
+            <a href="about.html" class="link-arrow">Discover Our Story <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured signatures -->
+    <section class="section section--cream" id="signatures">
+      <div class="container">
+        <div class="section-head section-head__row reveal">
+          <div>
+            <span class="kicker">From the Kitchen</span>
+            <h2 class="section-title">Signatures guests <em>come back for.</em></h2>
+            <p>Four plates that tell the SAVORA story — smoke, spice, slow cooking and a little indulgence.</p>
+          </div>
+          <div class="section-head__aside">
+            <a href="menu.html" class="link-arrow">View the Full Menu <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+        </div>
+        <div class="dish-grid" data-featured-dishes="butter-chicken,paneer-tikka,chicken-biryani,chettinad-chicken"></div>
+      </div>
+    </section>
+
+    <!-- Chef's special -->
+    <section class="section section--alt" id="chef-special">
+      <div class="container editorial editorial--wide-media">
+        <div class="editorial__content reveal">
+          <span class="kicker">Chef's Special</span>
+          <div class="special-chip" style="margin-top:16px"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg> Chef Arjun's Pick</div>
+          <div class="feature-dish">
+            <h3>Herb-Crusted Lamb Chops</h3>
+            <span class="feature-dish__price">₹540</span>
+          </div>
+          <p class="lead">New Zealand lamb racks are seared on the bone, pressed with a pistachio, parsley and thyme crust, then roasted to a blushing medium. Served with smoked carrot purée, charred baby carrots and a mint-scented lamb jus.</p>
+          <blockquote class="feature-quote">“A great lamb chop needs very little. Fire, salt, time — and something green to lift it.”</blockquote>
+          <div class="feature-actions">
+            <a href="item-details.html?id=lamb-chops" class="btn btn--primary">View This Dish <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            <a href="chefs.html" class="link-arrow">Meet Our Chefs <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+        </div>
+        <div class="editorial__media chef-special-media reveal" style="--delay:.1s">
+          <img src="assets/images/interiors/chef-special.jpg" alt="A chef tossing a flaming pan in the SAVORA kitchen" width="1248" height="832" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="stories" aria-labelledby="stories-title">
+      <div class="container testimonials-layout">
+        <div class="testimonial-aside reveal">
+          <span class="kicker">Guest Stories</span>
+          <h2 class="section-title" id="stories-title">Kind words, <em>kept close.</em></h2>
+          <p>From first dates to family Sundays, our guests write the best chapters of the SAVORA story. These reviews are fictional and created for this demo.</p>
+          <div class="rating-summary">
+            <span class="rating-summary__score">4.9</span>
+            <div class="rating-summary__meta">
+              <span class="stars" aria-label="4.9 out of 5 stars">
+                <span class="is-filled"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></span>
+                <span class="is-filled"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></span>
+                <span class="is-filled"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></span>
+                <span class="is-filled"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></span>
+                <span class="is-filled"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></span>
+              </span>
+              <span>Average from 5 demo guest reviews</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="--delay:.1s" data-testimonial-slider tabindex="0" aria-roledescription="carousel" aria-label="Guest testimonials">
+          <div class="testimonial-track" data-testimonial-slides aria-live="polite"></div>
+          <div class="slider-controls">
+            <div class="slider-arrows">
+              <button type="button" class="slider-btn" data-testimonial-prev aria-label="Previous testimonial"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg></button>
+              <button type="button" class="slider-btn" data-testimonial-next aria-label="Next testimonial"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+            </div>
+            <div class="slider-dots" data-testimonial-dots role="tablist" aria-label="Choose testimonial"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ambience preview -->
+    <section class="section section--tight" id="ambience" aria-labelledby="ambience-title">
+      <div class="container">
+        <div class="section-head section-head__row reveal">
+          <div>
+            <span class="kicker">The Room</span>
+            <h2 class="section-title" id="ambience-title">A room that <em>lingers.</em></h2>
+            <p>Golden light, warm wood and tables set far enough apart for real conversation.</p>
+          </div>
+          <div class="section-head__aside">
+            <a href="gallery.html" class="link-arrow">View the Full Gallery <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+        </div>
+        <div class="mosaic">
+          <a href="gallery.html" class="mosaic__item mosaic__item--a reveal">
+            <img src="assets/images/interiors/gallery-interior-1.jpg" alt="The warm main dining room at SAVORA" width="1400" height="1000" loading="lazy">
+            <span class="mosaic__caption"><span>Interior</span><strong>The Main Dining Room</strong></span>
+          </a>
+          <a href="gallery.html" class="mosaic__item mosaic__item--b reveal" style="--delay:.08s">
+            <img src="assets/images/food/gallery-dish-2.jpg" alt="An artfully plated dessert with berries and edible flowers" width="1200" height="900" loading="lazy">
+            <span class="mosaic__caption"><span>Signature Dishes</span><strong>Petit Four, Big Finish</strong></span>
+          </a>
+          <a href="gallery.html" class="mosaic__item mosaic__item--c reveal" style="--delay:.12s">
+            <img src="assets/images/interiors/gallery-interior-3.jpg" alt="A private dining table set with glassware and crisp linen" width="1400" height="1000" loading="lazy">
+            <span class="mosaic__caption"><span>Interior</span><strong>Quiet Corners</strong></span>
+          </a>
+          <a href="gallery.html" class="mosaic__item mosaic__item--d reveal" style="--delay:.16s">
+            <img src="assets/images/interiors/gallery-event-2.jpg" alt="Guests sharing a candlelit dinner at SAVORA" width="1400" height="1000" loading="lazy">
+            <span class="mosaic__caption"><span>Ambience</span><strong>Evenings at SAVORA</strong></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & location -->
+    <section class="section section--cream" id="visit" aria-labelledby="visit-title">
+      <div class="container visit-layout">
+        <div class="reveal">
+          <span class="kicker">Plan Your Visit</span>
+          <h2 class="section-title" id="visit-title" style="margin:16px 0 20px">Find us on <em>Cathedral Road.</em></h2>
+          <p class="lead" style="margin-bottom:30px">Walk in for lunch, linger over dinner or gather a few friends in the garden. We are open Tuesday to Sunday.</p>
+          <div class="hours-table" role="table" aria-label="Opening hours">
+            <div class="hours-row hours-row--head" role="row">
+              <span role="columnheader">Days</span><span role="columnheader">Lunch</span><span role="columnheader">Dinner</span>
+            </div>
+            <div class="hours-row" role="row"><strong role="cell">Tuesday – Thursday</strong><span role="cell">12:00 – 3:30 PM</span><span role="cell">6:30 – 11:00 PM</span></div>
+            <div class="hours-row" role="row"><strong role="cell">Friday – Sunday</strong><span role="cell">12:00 – 4:00 PM</span><span role="cell">6:30 – 11:30 PM</span></div>
+            <div class="hours-row" role="row"><strong role="cell">Monday</strong><span class="is-closed" role="cell">Closed</span><span class="is-closed" role="cell">Closed</span></div>
+          </div>
+          <p class="hours-note"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Last orders are taken 30 minutes before closing. For parties of 12 or more, please explore our private dining options.</span></p>
+          <div class="hours-foot">
+            <a href="reservation.html" class="btn btn--primary">Book a Table <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            <a href="order.html" class="btn btn--outline">Order Online</a>
+          </div>
+        </div>
+        <div class="reveal" style="--delay:.1s">
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+              <div class="info-row__body">
+                <span class="info-row__label">Address</span>
+                <p class="info-row__value">18, Cathedral Road, Gopalapuram,<br>Chennai, Tamil Nadu 600086</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+              <div class="info-row__body">
+                <span class="info-row__label">Reservations &amp; Enquiries</span>
+                <p class="info-row__value"><a href="tel:+914440001234">+91 44 4000 1234</a><small>Demo number — not monitored</small></p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+              <div class="info-row__body">
+                <span class="info-row__label">Email</span>
+                <p class="info-row__value"><a href="mailto:hello@savora.example">hello@savora.example</a><small>Demo address — no emails are received</small></p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></span>
+              <div class="info-row__body">
+                <span class="info-row__label">WhatsApp</span>
+                <p class="info-row__value"><a href="#" data-whatsapp data-wa-message="Hello SAVORA, I would like to ask about dining at your restaurant. (Demo enquiry)">Chat with us on WhatsApp</a><small>Demo number: +91 98765 43210</small></p>
+              </div>
+            </div>
+          </div>
+          <div class="hours-foot">
+            <a href="contact.html" class="link-arrow">Get Directions &amp; Contact Details <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <div class="container newsletter__inner reveal">
+        <span class="kicker kicker--center">The SAVORA Letter</span>
+        <h2 class="section-title" id="newsletter-title">A seat at our table, <em>in your inbox.</em></h2>
+        <p>Occasional notes on new menus, chef's tables and seasonal evenings. This is a demo form — nothing is sent and no emails are stored outside your browser.</p>
+        <form class="newsletter-form js-newsletter-form" novalidate>
+          <label class="sr-only" for="newsletter-email">Email address</label>
+          <input type="email" id="newsletter-email" name="email" placeholder="Your email address" autocomplete="email" required>
+          <button type="submit" class="btn btn--primary">Subscribe <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+        </form>
+        <p class="form-note" data-form-message role="status" aria-live="polite"></p>
+        <p class="newsletter__fine">By subscribing you agree to receive demo-only updates. Unsubscribe any time.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

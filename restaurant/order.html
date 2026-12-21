@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Online — SAVORA</title>
+  <meta name="description" content="Build a demo order from the SAVORA menu. Add dishes, change quantities, apply demo coupon codes and see your totals. A frontend demo only — no real orders or payments.">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="order">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero page-hero--compact" aria-labelledby="page-title">
+      <img class="page-hero__bg" src="assets/images/food/gallery-dish-1.jpg" alt="A generous Indian thali with rice, curries, bread and chutneys" width="1200" height="900">
+      <div class="container page-hero__content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Order Online</span></nav>
+        <span class="kicker">Order Online</span>
+        <h1 id="page-title">Your favourites, <em>at home.</em></h1>
+        <p>Choose from the full SAVORA menu, build your cart and watch taxes, delivery and coupons add up. This is a frontend demo — no real order is placed and no payment is taken.</p>
+      </div>
+    </section>
+
+    <section class="section" id="order-browse" aria-label="Online ordering">
+      <div class="container">
+        <div class="order-layout">
+          <aside class="order-sidebar" aria-label="Menu categories">
+            <span class="order-sidebar__title">Browse Menu</span>
+            <div class="order-sidebar__list" id="order-categories" role="group" aria-label="Filter dishes by category"></div>
+          </aside>
+
+          <div class="order-main">
+            <div class="order-search-row">
+              <div class="search-box">
+                <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+                <label class="sr-only" for="order-search">Search dishes</label>
+                <input type="search" id="order-search" placeholder="Search dishes, ingredients or categories…" autocomplete="off">
+                <button type="button" class="search-clear" id="order-search-clear" aria-label="Clear search" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+              </div>
+              <p class="menu-count" id="order-count" role="status" aria-live="polite">Loading dishes…</p>
+            </div>
+
+            <div class="order-grid" id="order-grid" aria-live="polite"></div>
+
+            <div class="empty-state" id="order-empty" hidden>
+              <span class="empty-state__icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></span>
+              <h3>No dishes match that search</h3>
+              <p>Try another dish or ingredient, or browse all categories.</p>
+              <button type="button" class="btn btn--primary" data-order-reset>Show All Dishes <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+            </div>
+
+            <p class="menu-footnote">
+              <svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+              <span>Demo ordering: prices are in Indian Rupees (₹). GST is calculated at 5%. Delivery is ₹49, and free on orders of ₹999 or more after discounts. Try coupon codes <strong>SAVORA10</strong>, <strong>WELCOME100</strong>, <strong>FEAST20</strong> or <strong>FREEDEL</strong>. Your cart stays in this browser after a refresh.</span>
+            </p>
+          </div>
+
+          <aside class="order-cart" id="order-cart" aria-label="Your cart">
+            <div id="order-cart-inner">
+              <div class="order-cart__head">
+                <div><span class="kicker">Your Order</span><h2>Your Cart</h2></div>
+              </div>
+              <div class="empty-cart"><p class="menu-count">Loading your cart…</p></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="order-mobile-bar" id="order-mobile-bar" hidden></div>
+
+    <!-- Demo order confirmation modal -->
+    <div class="modal" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-modal-title" hidden>
+      <div class="modal__backdrop" data-modal-close></div>
+      <div class="modal__panel" role="document">
+        <button type="button" class="icon-btn icon-btn--plain modal__close" data-modal-close aria-label="Close order confirmation dialog"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+        <span class="kicker">Almost There</span>
+        <h2 id="order-modal-title">Confirm your demo order</h2>
+        <p class="modal__note">Please review your selection. Confirming saves a demo order in this browser only. <strong>No payment is taken and no food will be prepared or delivered.</strong></p>
+        <div id="order-modal-summary"></div>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--outline" data-modal-close>Keep Editing</button>
+          <button type="button" class="btn btn--primary" id="order-confirm">Confirm Demo Order <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/order.js" defer></script>
+</body>
+</html>

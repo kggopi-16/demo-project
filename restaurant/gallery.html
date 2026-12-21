@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — SAVORA</title>
+  <meta name="description" content="A visual tour of SAVORA: the dining room, signature dishes, chef preparation, dining ambience and celebrations. Filter the gallery and open any image in a lightbox.">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="gallery">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero page-hero--compact" aria-labelledby="page-title">
+      <img class="page-hero__bg" src="assets/images/interiors/gallery-interior-1.jpg" alt="The glowing SAVORA dining room set for dinner service" width="1400" height="1000">
+      <div class="container page-hero__content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Gallery</span></nav>
+        <span class="kicker">Gallery</span>
+        <h1 id="page-title">Moments worth <em>remembering.</em></h1>
+        <p>The room, the plates, the people behind them and the evenings that unfold here. Filter by moment and tap any image to view it larger.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Photo gallery">
+      <div class="container">
+        <div class="gallery-toolbar">
+          <div class="filter-bar" id="gallery-filters" role="group" aria-label="Filter gallery by category"></div>
+        </div>
+        <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+        <div class="gallery-foot">
+          <p><strong>Demo gallery.</strong> Photographs are illustrative and do not show a real SAVORA restaurant.</p>
+          <a href="events.html" class="link-arrow">Host Your Celebration With Us <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" hidden>
+      <button type="button" class="lightbox__close" data-lb-close aria-label="Close gallery viewer"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" data-lb-prev aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg></button>
+      <figure class="lightbox__figure">
+        <img id="lightbox-img" alt="">
+        <figcaption>
+          <span class="lightbox__cat" id="lightbox-cat"></span>
+          <h3 id="lightbox-title"></h3>
+          <span class="lightbox__count" id="lightbox-count"></span>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox__nav lightbox__nav--next" data-lb-next aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</body>
+</html>

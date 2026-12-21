@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — SAVORA</title>
+  <meta name="description" content="Explore the SAVORA demo menu: 36 dishes across starters, soups, main course, Indian cuisine, continental, pizza and pasta, desserts and beverages. Prices in Indian Rupees.">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="menu">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero page-hero--compact" aria-labelledby="page-title">
+      <img class="page-hero__bg" src="assets/images/hero/hero.jpg" alt="An overhead spread of Indian dishes, chutneys and breads" width="2000" height="1250">
+      <div class="container page-hero__content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Menu</span></nav>
+        <span class="kicker">The Menu</span>
+        <h1 id="page-title">A journey through <em>flavour.</em></h1>
+        <p>Thirty-six dishes across eight chapters — from Chennai street-food classics and Chettinad spice to wood-fired pizza and pastry-kitchen desserts. Every price is in Indian Rupees.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Menu items">
+      <div class="container">
+        <div class="menu-toolbar">
+          <div class="menu-categories filter-bar" id="menu-categories" role="group" aria-label="Filter dishes by category"></div>
+          <div class="menu-controls">
+            <div class="search-box">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <label class="sr-only" for="menu-search">Search the menu</label>
+              <input type="search" id="menu-search" placeholder="Search dishes, ingredients or categories…" autocomplete="off">
+            </div>
+            <div class="select-wrap">
+              <label for="menu-sort">Sort</label>
+              <select id="menu-sort">
+                <option value="recommended">Recommended</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+            <div class="select-wrap select-wrap--diet">
+              <label for="menu-diet">Diet</label>
+              <select id="menu-diet">
+                <option value="all">All</option>
+                <option value="veg">Veg only</option>
+                <option value="non-veg">Non-veg</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-meta">
+          <p class="menu-count" id="menu-count" role="status" aria-live="polite">Loading the menu…</p>
+          <button type="button" class="text-link-btn" id="menu-clear" hidden>Clear filters <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+        </div>
+
+        <div class="dish-grid" id="menu-grid" aria-live="polite"></div>
+
+        <div class="empty-state" id="menu-empty" hidden>
+          <span class="empty-state__icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></span>
+          <h3>No dishes match that search</h3>
+          <p>Try a different dish, ingredient or category. Or clear the filters to see the full menu.</p>
+          <button type="button" class="btn btn--primary" data-menu-reset>Show All Dishes <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+        </div>
+
+        <p class="menu-footnote">
+          <svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+          <span>Demo menu: all dishes, descriptions and prices are fictional and shown in Indian Rupees (₹). Green square marks vegetarian dishes; red circle marks non-vegetarian dishes. Dishes marked <strong>Popular</strong> or <strong>Chef's Special</strong> are our demo recommendations. Add dishes to your cart — your selection is saved in this browser.</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</body>
+</html>
